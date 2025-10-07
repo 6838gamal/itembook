@@ -1,0 +1,66 @@
+{
+    "hero": {
+        "subtitle": "Your one-stop solution for browsing local shops, managing orders, and getting everything delivered to your doorstep.",
+        "cta": "Sign Up or Log In"
+    },
+    "features": {
+        "tag": "Key Features",
+        "title": "A Platform for Everyone",
+        "subtitle": "Whether you're shopping, selling, or delivering, ItemBook has the tools you need to succeed.",
+        "buyer": {
+            "title": "For Buyers",
+            "features": [
+                "Browse local inventories on an interactive map.",
+                "Track your orders in real-time.",
+                "Chat directly with sellers and couriers."
+            ]
+        },
+        "seller": {
+            "title": "For Sellers",
+            "features": [
+                "Set up your digital storefront in minutes.",
+                "Manage products, inventory, and orders.",
+                "Gain insights with sales analytics."
+            ]
+        },
+        "ai": {
+            "title": "AI-Powered Suggestions",
+            "features": [
+                "Discover new shops with smart recommendations.",
+                "Our AI analyzes your preferences to find your next favorite spot.",
+                "Personalized shopping experience."
+            ]
+        }
+    },
+    "auth": {
+        "backToHome": "Back to Home",
+        "orContinueWith": "Or continue with",
+        "emailLabel": "Email",
+        "passwordLabel": "Password",
+        "login": {
+            "tab": "Login",
+            "title": "Login",
+            "description": "Enter your email below to login to your account",
+            "google": "Login with Google",
+            "forgotPassword": "Forgot your password?",
+            "button": "Login"
+        },
+        "signup": {
+            "tab": "Sign Up",
+            "title": "Sign Up",
+            "description": "Enter your information to create an account",
+            "google": "Sign up with Google",
+            "nameLabel": "Name",
+            "roleLabel": "I am a...",
+            "roles": {
+                "buyer": "Buyer",
+                "seller": "Seller",
+                "driver": "Driver"
+            },
+            "button": "Create Account"
+        }
+    },
+    "footer": {
+        "rights": "All rights reserved."
+    }
+}
